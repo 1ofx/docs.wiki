@@ -1,10 +1,10 @@
 # How to Mint
 
-To mint your art on 1 of X, follow these steps:
+See [this repo](https://github.com/1ofx/vanilla) for an example project. It contains all the steps required, otherwise follow these steps:
 
 1. **Create an html file with your artwork.**
 
-   Artwork must be web based. Static assets are allowed but must use relative urls. Although relative urls are not required on [1ofx.net](1ofx.net), other sites like OpenSea require relative urls for assets.
+   Artwork must be web based. Static assets are allowed but must use relative urls. Although relative urls are not required on [1ofx.net](1ofx.net), other sites like OpenSea require relative urls for assets. A square image will be taken of the art so make sure the art works at a 1:1 aspect ratio. You should also scale your art to fill the viewport.
 
 2. [Include the 1 of X script](https://github.com/1ofx/vanilla/blob/main/1ofx.js) as the **first** script in your html file.
 
