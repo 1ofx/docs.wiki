@@ -1,1 +1,2 @@
-Welcome to the wiki
+# Welcome to the 1 of X wiki
+
