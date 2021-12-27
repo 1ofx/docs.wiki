@@ -4,7 +4,7 @@ See [this repo](https://github.com/1ofx/vanilla) for an example project. It cont
 
 1. **Create an html file with your artwork.**
 
-    * Artwork must be web based.
+    * The artwork must be web based.
     * Static assets are allowed but must use relative urls. Although relative urls are not required on [1ofx.net](1ofx.net), other sites like OpenSea require relative urls for assets.
     * A square image will be taken of the art so make sure the art works at a 1:1 aspect ratio.
     * Scale your art to fill the viewport.
@@ -20,4 +20,4 @@ See [this repo](https://github.com/1ofx/vanilla) for an example project. It cont
 
 4. **Zip and upload.**
     
-   Zip your files and upload them on 1ofx.net. You'll be prompted to select a price and a supply of tokens. You will have to submit a transaction to put your project on the blockchain and another to enable minting.
+   Zip your files and upload them on [https://1ofx.net/profile/upload](https://1ofx.net/profile/upload). You'll be prompted to select a price and a supply of tokens. You will have to submit a transaction to put your project on the blockchain and another to enable minting.
