@@ -1,5 +1,3 @@
-# How to Mint
-
 See [this repo](https://github.com/1ofx/vanilla) for an example project. It contains all the steps required, otherwise follow these steps:
 
 1. **Create an html file with your artwork.**
