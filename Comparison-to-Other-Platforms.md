@@ -44,7 +44,7 @@ There are two aspects of fxhash that 1 of X improves on, that may not be importa
 
 ## polyblocks.io
 
-PolyBlocks was just released. Metadata for PB is created before minting, but unfortunately is not compatible with OpenSea's metadata specification. The metadata is also created just before minting and the screenshot is uploaded from the buyer's computer, which means an image could be injected that is not actually from the collection.
+PolyBlocks was just released. The metadata is created just before minting and the screenshot is uploaded from the buyer's computer, which means an image could be injected that is not actually from the collection. PolyBlocks uses ipfs, but uses the ipfs.io domain instead of the ipfs:// protocol. Although most ipfs lookups use ipfs.io, depending on ipfs.io always being available is not necessary.
 
 ## 1ofx.net
 
