@@ -1,5 +1,3 @@
-# Lazy Minting
-
 Unlike other Generative Art minting platforms, [1ofx.net](1ofx.net) lazy mints every token. This is beneficial for several reasons:
 
 1. Buyers know what they're buying.
