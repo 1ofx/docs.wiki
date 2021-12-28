@@ -1,5 +1,3 @@
-# Comparison to Other Platforms
-
 ## artblocks.io
 
 I actually intended to publish on Art Blocks until I read [this thread](https://discord.com/channels/411959613370400778/763407935127945226/890256865290768444) in the Art Blocks discord. Art Blocks is a closed platform, and that seems to be working very well for them. Unfortunately for me, it means I cant publish my artwork without going through a lengthy application process.
