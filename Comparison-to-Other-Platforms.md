@@ -50,7 +50,9 @@ PolyBlocks has also not verified their contract. On the website they say the con
 
 ## 1ofx.net
 
-1. Metadata on 1 of X is immutably stored in IPFS.
+1 of X aims to solve each of these concerns while being an open platform where anybody can create and collect NFTs.
+
+1. Metadata on 1 of X is immutably stored in IPFS and there is no way to change the metadata url after minting.
 
    Even if 1 of X is shut down, the artwork can be pinned by anyone and the token will live on. IPFS saved Hic et nunc's collectors from loosing their tokens.
 
@@ -61,3 +63,11 @@ PolyBlocks has also not verified their contract. On the website they say the con
 3. 1 of X runs on Polygon.
 
    The most expensive gas fees you'll pay are when you bridge your erc20 matic into polygon network matic. Everything else is basically free. This allows artists to experiment and create inexpensive pieces of art.
+
+4. No artist application.
+
+   There is no need. Moderation is done via enabling or disabling lazy minting.
+
+5. Bridge to Ethereum (coming soon)
+
+   The 1 of X contract is POS bridge compatible. You can transfer your Polygon tokens to Ethereum.
