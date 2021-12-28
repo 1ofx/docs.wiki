@@ -46,6 +46,8 @@ There are two aspects of fxhash that 1 of X improves on, that may not be importa
 
 PolyBlocks was just released. The metadata is created just before minting and the screenshot is uploaded from the buyer's computer, which means an image could be injected that is not actually from the collection. PolyBlocks uses ipfs, but uses the ipfs.io domain instead of the ipfs:// protocol. Although most ipfs lookups use ipfs.io, depending on ipfs.io always being available is not necessary.
 
+PolyBlocks has also not verified their contract. On the website they say the contract is at [0x0EbA52CccC57052CDB43EAE1D7d0B2715A0fe24E](https://polygonscan.com/address/0x0EbA52CccC57052CDB43EAE1D7d0B2715A0fe24E#code) but transactions are sent to [0x311965DF66a29A0dAEFdfb3F62ad1f457Bebb7a3](https://polygonscan.com/address/0x311965DF66a29A0dAEFdfb3F62ad1f457Bebb7a3). I assume this is the `marketplace` mentioned in the verified contract. The contract also has an escape hatch to set the token metadata to anything, which means tokens are not immutable.
+
 ## 1ofx.net
 
 1. Metadata on 1 of X is immutably stored in IPFS.
