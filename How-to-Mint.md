@@ -14,7 +14,7 @@ See [this repo](https://github.com/1ofx/vanilla) for an example project. It cont
 
 3. **Trigger the snapshot and save features by calling `window.OneOfX.save(features)`**
 
-   1 of X's will render variations of your artwork and save a screenshot on IPFS. It is up to you to decide when the screenshot is taken. 1 of X will take a snapshot at 10 seconds if `OneOfX.save` is not called.
+   1 of X's will render variations of your artwork and save a screenshot on IPFS. It is up to you to decide when the screenshot is taken. 1 of X will take a snapshot at 20 seconds if `OneOfX.save` is not called.
 
 4. **Zip and upload.**
     
