@@ -6,7 +6,7 @@ After researching how Art Blocks works, I found some parts of their technology w
 
 1. Art Blocks hosts their metadata on their server at artblocks.io.
 
-   NFTs are a deed to digital property. By hosting the token meta data on their server, they can change the metadata as they need. I'm sure this has come in handy but it means they can alter artwork after it has been created. Although this is unlikely, it would be nice if the token you purchased was guaranteed not to change. Art Blocks guards against this by storing some token information on the blockchain, but this is outside the ERC721 specification. Secondary marketplaces like OpenSea would display the altered token.
+   NFTs are a deed to digital property. By hosting the token meta data on their server, they can change the metadata as they need. I'm sure this has come in handy but it means they can alter artwork after it has been created. Although this is unlikely, it would be nice if the token you purchased was guaranteed not to change. Art Blocks guards against this by storing some token information on the blockchain, but this is outside the token's metadata. Secondary marketplaces like OpenSea would display the altered token.
 
    Hosting the metadata on artblocks.io means if artblocks.io goes down, or Art Blocks the organization [discontinues without notice](https://news.bitcoin.com/popular-tezos-nft-marketplace-discontinues-services-without-explanation/), all the artwork hosted at artblocks.io may be destroyed. Because everything is hosted mutably on their servers, there are no guarantees that the artwork will be around.
 
