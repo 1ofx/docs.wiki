@@ -18,4 +18,4 @@ See [this repo](https://github.com/1ofx/vanilla) for an example project. It cont
 
 4. **Zip and upload.**
     
-   Zip your files and upload them on [https://1ofx.net/profile/upload](https://1ofx.net/profile/upload). You'll be prompted to select a price and a supply of tokens. You will have to submit a transaction to put your project on the blockchain and another to enable minting.
+   Zip your files and upload them on [https://1ofx.net/upload](https://1ofx.net/profile/upload). You'll be prompted to select a price and a supply of tokens. You will have to submit a transaction to put your project on the blockchain and another to enable minting.
